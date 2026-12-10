@@ -20,6 +20,7 @@ jobs:
     with:
       spec_sha: ${{ inputs.spec_sha }}
       release: ${{ inputs.release }}
+      spec-repo: akeylesslabs/akeyless-go
       commands: '[["nix","shell","nixpkgs#nodejs","--command","npm","install","akeyless@latest"],["nix","shell","nixpkgs#nodejs","--command","npm","run","package"]]'
     secrets:
       app-id: ${{ secrets.FACTORY_APP_ID }}
