@@ -16,7 +16,7 @@
     language = "npm";
     builder = "action";
     pname = "akeyless-github-action";
-    npmDepsHash = "sha256-0xATbadtb/oeX85Hhtn/OXnqiurk/lDX59a2Dzivj8E=";
+    npmDepsHash = "sha256-u4SjeIvs0k0rx0foMlYZbVVPfXwAnxoqjfiups/HCQY=";
     npmBuildScript = "package";
     nodeOptions = "--openssl-legacy-provider";
     description = "Akeyless GitHub Action for fetching secrets and provisioning access";
