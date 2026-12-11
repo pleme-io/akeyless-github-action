@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "spec": "2fd5eb19cfc4c3d62e4201f35f718eee97d9e510",
+  "entries": [
+    {
+      "location": "/components/schemas/StringOrBool",
+      "kind": "schema_removed",
+      "removed_in": "v5.0.46",
+      "since": "2026-12-11",
+      "value": {
+        "description": "StringOrBool accepts JSON strings, booleans, and numbers for backward\ncompatibility with older SDK versions that send boolean values for\nrotate-after-disconnect.",
+        "type": "string",
+        "x-go-package": "akeyless.io/akeyless-main-repo/go/src/client"
+      }
+    },
+    {
+      "location": "/components/schemas/GenerateIntermediateCAOutput/properties/scep_url",
+      "kind": "property_removed",
+      "removed_in": "v5.0.46",
+      "since": "2026-12-11",
+      "value": {
+        "type": "string",
+        "x-go-name": "ScepURL"
+      }
+    },
+    {
+      "location": "/components/schemas/GenerateIntermediateCAOutput/properties/certificate_name",
+      "kind": "property_removed",
+      "removed_in": "v5.0.46",
+      "since": "2026-12-11",
+      "value": {
+        "type": "string",
+        "x-go-name": "CertificateName"
+      }
+    }
+  ]
+}
